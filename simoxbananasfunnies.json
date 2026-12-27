@@ -1,0 +1,17 @@
+{
+  "id": "simoxbananasfunnies",
+  "name": "SimoxBanana's Funnies",
+  "author": [
+    "SimoxBanana"
+  ],
+  "description": "a slightly unbalanced mess of a balatro mod made by SimoxBanana. most of the stuff you'll see is made by me and me only (including some of the sfx!), made with jokerforge and my very limited lua coding knowledge that i (sort of) expanded by looking through other various different balatro mods without actually learning anything",
+  "prefix": "sim",
+  "main_file": "main.lua",
+  "version": "1.0.0",
+  "priority": 0,
+  "badge_colour": "666665",
+  "badge_text_colour": "FFFFFF",
+  "dependencies": [
+    "Steamodded (>=1.0.0~BETA-0827c)"
+  ]
+}
