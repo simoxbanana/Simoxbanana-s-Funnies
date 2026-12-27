@@ -8,7 +8,9 @@ Do note that this mod wasn't made with the idea of being able to be used with ot
 # HOW 2 INSTALL
 
 https://www.youtube.com/watch?v=uDfxnwHO134
+
 I can't be bothered to explain it myself, sorgy
+
 Essentially, install the latest versions of Steamodded and Lovely and this mod and make sure everything is in \AppData\Roaming\Balatro\Mods
 
 # THE CONTENT ADDED, IN SPECIFIC
