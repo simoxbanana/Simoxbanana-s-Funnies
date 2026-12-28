@@ -5,6 +5,8 @@ A slightly (very) unbalanced mess of a Balatro mod made by SimoxBanana with the 
 The mod includes references from other media, inside jokes and original creations by me as content!
 Do note that this mod wasn't made with the idea of being able to be used with others. If you experience problems because of it, please don't report it. Thanks!
 
+[NOTE: THIS MOD IS SET TO GO THROUGH A CODE REWORK AT SOME POINT]
+
 # HOW 2 INSTALL
 
 https://www.youtube.com/watch?v=uDfxnwHO134
@@ -28,3 +30,26 @@ Essentially, install the latest versions of Steamodded and Lovely and this mod a
 1 Rarity
 
 2 Consumable Types (5 of 1, 1 of the other)
+
+
+# THE REFERENCED MEDIA
+
+Umamusume: Pretty Derby
+
+Hawaii Part II
+
+Deepwoken
+
+Various Memes & Inside Jokes
+
+Rhythm Heaven
+
+Sekiro: Shadows Die Twice
+
+Halfsword
+
+Geometry Dash
+
+Critical Legends 2
+
+Fisch
